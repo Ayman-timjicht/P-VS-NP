@@ -26,7 +26,7 @@ It can be proved mathematically that if a correct instruction
 exists, the algorithm will find it. In Addition, the algorithm can be extended to k-SAT.
 The reason lies in a contradictory statement like [V1, V2] and [NotV1, NotV2].
 Reversing from the state where V1 is true and V2 is true to the state where V1 is true and V2 is false is sufficient to find a solution.
-Additionally, if the statement is not contradictory, we choose the one that maximizes the likelihood of finding the solution.
+If the statement is not contradictory, we choose the one that maximizes the likelihood of finding the solution.
 This means that if a solution exists, the algorithm will find it.
 Applying the same concept to k-SAT will yield a correct solution to the P = NP problem.
 """
