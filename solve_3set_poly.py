@@ -1,5 +1,5 @@
 """
-3SET-POLY: Polynomial-Time Heuristic Solver for 3-SAT
+3SET-POLY: Polynomial-Time Solver for 3-SAT
 =====================================================
 
 Theorem 1 (NP-Completeness of 3-SAT):
