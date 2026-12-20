@@ -1,0 +1,263 @@
+{
+  "examples": {
+    "middle": {
+      "solutions": [
+        "TTF",
+        "TFT",
+        "TFF",
+        "FTF",
+        "FFT"
+      ],
+      "n_solutions": 5,
+      "default": 2,
+      "majority": 1,
+      "jw": 1,
+      "score": 1,
+      "hamming": 1,
+      "majority_bits": "TFF",
+      "jw_bits": "TFF",
+      "score_order": [
+        "TTF",
+        "TFT",
+        "TFF",
+        "FTF",
+        "FFT",
+        "TTT",
+        "FTT",
+        "FFF"
+      ],
+      "scores": {
+        "TTT": 2,
+        "TTF": 3,
+        "TFT": 3,
+        "TFF": 3,
+        "FTT": 2,
+        "FTF": 3,
+        "FFT": 3,
+        "FFF": 2
+      }
+    },
+    "unique": {
+      "solutions": [
+        "TFT"
+      ],
+      "n_solutions": 1,
+      "default": 3,
+      "majority": 1,
+      "jw": 1,
+      "score": 1,
+      "hamming": 1,
+      "majority_bits": "TFT",
+      "jw_bits": "TFT",
+      "score_order": [
+        "TFT",
+        "TTT",
+        "TTF",
+        "TFF",
+        "FTT",
+        "FTF",
+        "FFT",
+        "FFF"
+      ],
+      "scores": {
+        "TTT": 6,
+        "TTF": 6,
+        "TFT": 7,
+        "TFF": 6,
+        "FTT": 6,
+        "FTF": 6,
+        "FFT": 6,
+        "FFF": 6
+      }
+    },
+    "unsat8": {
+      "solutions": [],
+      "n_solutions": 0,
+      "default": 8,
+      "majority": 8,
+      "jw": 8,
+      "score": 8,
+      "hamming": 8,
+      "majority_bits": "TTT",
+      "jw_bits": "TTT",
+      "score_order": [
+        "TTT",
+        "TTF",
+        "TFT",
+        "TFF",
+        "FTT",
+        "FTF",
+        "FFT",
+        "FFF"
+      ],
+      "scores": {
+        "TTT": 7,
+        "TTF": 7,
+        "TFT": 7,
+        "TFF": 7,
+        "FTT": 7,
+        "FTF": 7,
+        "FFT": 7,
+        "FFF": 7
+      }
+    },
+    "simple2": {
+      "solutions": [
+        "TTT",
+        "TFT",
+        "TFF",
+        "FTT",
+        "FTF",
+        "FFT"
+      ],
+      "n_solutions": 6,
+      "default": 1,
+      "majority": 1,
+      "jw": 1,
+      "score": 1,
+      "hamming": 1,
+      "majority_bits": "TTT",
+      "jw_bits": "TTT",
+      "score_order": [
+        "TTT",
+        "TFT",
+        "TFF",
+        "FTT",
+        "FTF",
+        "FFT",
+        "TTF",
+        "FFF"
+      ],
+      "scores": {
+        "TTT": 2,
+        "TTF": 1,
+        "TFT": 2,
+        "TFF": 2,
+        "FTT": 2,
+        "FTF": 2,
+        "FFT": 2,
+        "FFF": 1
+      }
+    }
+  },
+  "perm": {
+    "middle": {
+      "min": 1,
+      "max": 4,
+      "mean": 1.5,
+      "median": 1,
+      "p_stop_1": 0.625
+    },
+    "unique": {
+      "min": 1,
+      "max": 8,
+      "mean": 4.5,
+      "median": 5,
+      "p_stop_1": 0.125
+    },
+    "unsat8": {
+      "min": 8,
+      "max": 8,
+      "mean": 8.0,
+      "median": 8
+    },
+    "simple2": {
+      "min": 1,
+      "max": 3,
+      "mean": 1.2857142857142858,
+      "median": 1,
+      "p_stop_1": 0.75
+    }
+  },
+  "all256": {
+    "default_TTT_first": {
+      "mean_all": 1.9921875,
+      "mean_sat": 1.968627450980392,
+      "mean_unsat": 8.0,
+      "max": 8,
+      "solved_in_1": 128,
+      "sat_count": 255
+    },
+    "majority_first": {
+      "mean_all": 1.21484375,
+      "mean_sat": 1.188235294117647,
+      "mean_unsat": 8.0,
+      "max": 8,
+      "solved_in_1": 227,
+      "sat_count": 255
+    },
+    "jw_first": {
+      "mean_all": 1.21484375,
+      "mean_sat": 1.188235294117647,
+      "mean_unsat": 8.0,
+      "max": 8,
+      "solved_in_1": 227,
+      "sat_count": 255
+    },
+    "clause_score": {
+      "mean_all": 1.02734375,
+      "mean_sat": 1.0,
+      "mean_unsat": 8.0,
+      "max": 8,
+      "solved_in_1": 255,
+      "sat_count": 255
+    },
+    "hamming_majority": {
+      "mean_all": 1.16796875,
+      "mean_sat": 1.1411764705882352,
+      "mean_unsat": 8.0,
+      "max": 8,
+      "solved_in_1": 227,
+      "sat_count": 255
+    },
+    "oracle_solution_first": {
+      "mean_all": 1.02734375,
+      "mean_sat": 1.0,
+      "mean_unsat": 8.0,
+      "max": 8,
+      "solved_in_1": 255,
+      "sat_count": 255
+    }
+  },
+  "larger": [
+    {
+      "n": 6,
+      "m": 26,
+      "trials": 200,
+      "sat": 161,
+      "space": 64,
+      "mean_default": 31.63,
+      "mean_majority": 29.955,
+      "mean_score": 13.285,
+      "mean_oracle": 13.285,
+      "max_default": 64,
+      "max_score": 64
+    },
+    {
+      "n": 8,
+      "m": 34,
+      "trials": 120,
+      "sat": 95,
+      "space": 256,
+      "mean_default": 131.84166666666667,
+      "mean_majority": 127.88333333333334,
+      "mean_score": 54.125,
+      "mean_oracle": 54.125,
+      "max_default": 256,
+      "max_score": 256
+    },
+    {
+      "n": 10,
+      "m": 42,
+      "trials": 60,
+      "sat": 45,
+      "space": 1024,
+      "mean_default": 538.2666666666667,
+      "mean_majority": 531.2333333333333,
+      "mean_score": 256.75,
+      "mean_oracle": 256.75,
+      "max_default": 1024,
+      "max_score": 1024
+    }
+  ]
+}
